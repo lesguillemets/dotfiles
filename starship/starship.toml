@@ -58,7 +58,7 @@ modified = '*'
 diverged = '<>'
 
 [git_state]
-format = '[\($state( $progress_current of $progress_total)\)]($style)]'
+format = '[\($state( $progress_current of $progress_total)\)]($style)'
 style = 'prompt_orange bold'
 
 [cmd_duration]
