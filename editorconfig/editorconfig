@@ -1,5 +1,5 @@
 [*]
-end_of_line = lf
+# end_of_line = lf -- without fileformats=unix, it can overwrite eols silently
 insert_final_newline = true
 
 [*.ts]
